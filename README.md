@@ -1,4 +1,4 @@
-# EPlus Lighting - Plataforma Web para Iluminação LED
+# Configurador de Soluções de Iluminação LED Personalizadas
 
 Plataforma full-stack desenvolvida para a **EPlus Lighting** no âmbito do estágio curricular na **EntreLED**. Combina um catálogo de produtos de iluminação LED, um **configurador de soluções LED assistido por IA**, geração automática de **orçamentos em PDF** e um **painel de administração** completo para gestão do negócio.
 
